@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thoughtful, personal healthcare in Pune. Meet FYT's CarePlus Clinic and explore our medical services.">
+    <title>FYT's CarePlus Clinic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#home">Skip to content</a>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a class="logo" href="#home" aria-label="FYT's CarePlus Clinic home">
+            <span>FYT's</span> CarePlus <small>CLINIC · PUNE</small>
+        </a>
+        <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span></span><span></span>
+        </button>
+        <ul class="nav-links" id="primary-navigation">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#appointment" class="appointment-btn">Book a visit <span aria-hidden="true">↗</span></a>
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+<main>
+<section class="hero" id="home">
+
+    <!-- Left Content -->
+    <div class="hero-content">
+
+        <p class="hero-tagline"><span class="eyebrow-mark"></span> YOUR HEALTH, HELD WITH CARE</p>
+
+        <h1>
+            Care that sees
+            <span>the whole you.</span>
+        </h1>
+
+        <p class="hero-description">
+            Thoughtful medicine, trusted specialists and a little more time to listen. A better kind of care, made personal for you and your family.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#appointment" class="hero-btn">
+                Book an appointment <span aria-hidden="true">↗</span>
+            </a>
+
+            <a href="#services" class="secondary-btn">
+                Explore our care
+            </a>
+        </div>
+        <p class="hero-note"><span aria-hidden="true">✳</span> A calmer, more considered clinic experience</p>
+    </div>
+
+    <!-- Right Image -->
+    <figure class="hero-image">
+        <img
+            src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1500&q=85"
+            alt="A clinician gently holding a patient's hand during care"
+            fetchpriority="high"
+        >
+        <figcaption><span>CARE, IN GOOD COMPANY</span><span>PUNE · INDIA</span></figcaption>
+        <span class="image-index" aria-hidden="true">01 / 03</span>
+    </figure>
+
+</section>
+
+<div class="practice-strip" aria-label="Clinic values">
+    <span>GOOD MEDICINE, MADE PERSONAL</span>
+    <span>CARE THAT CONNECTS</span>
+    <span>HERE FOR EVERY CHAPTER</span>
+</div>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+
+    <div class="section-heading services-heading">
+        <div>
+            <p class="section-tag">WHAT WE OFFER</p>
+            <h2>Care for all<br><em>of life's moments.</em></h2>
+        </div>
+        <p>From everyday check-ins to more focused expertise, find the right care for where you are right now.</p>
+    </div>
+
+    <!-- Search and filters -->
+    <div class="service-controls">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input type="search" id="service-search" placeholder="Find a service" aria-label="Search services"></label>
+        <div class="filter-buttons"></div>
+    </div>
+
+    <!-- Cards are created by script.js -->
+    <div class="services-container"></div>
+    <p class="no-results" role="status" hidden>No services match. Try another word or choose All.</p>
+
+</section>
+
+<!-- ABOUT US SECTION -->
+
+<section class="about" id="about">
+
+    <!-- About Image -->
+    <figure class="about-image">
+    <img
+        src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1400&q=85"
+        alt="Modern and welcoming clinic reception"
+        loading="lazy"
+    >
+    <figcaption>SPACE TO FEEL AT EASE <span>01 — OUR PRACTICE</span></figcaption>
+    </figure>
+
+    <!-- About Content -->
+    <div class="about-content">
+
+        <p class="about-tag">ABOUT FYT'S CAREPLUS CLINIC</p>
+
+        <h2>
+            A thoughtful<br>approach to <em>being well.</em>
+        </h2>
+
+        <p class="about-description">
+            At FYT's CarePlus Clinic, we believe that everyone
+            deserves quality healthcare. Our goal is to provide
+            compassionate, reliable and personalized medical
+            services in a comfortable environment.
+        </p>
+
+        <!-- Clinic Highlights -->
+        <div class="about-features">
+
+            <div class="feature">
+                <span>01</span>
+                <p><strong>People who listen</strong><small>Experienced professionals, here for you.</small></p>
+            </div>
+
+            <div class="feature">
+                <span>02</span>
+                <p><strong>Room to feel at ease</strong><small>Modern facilities, a warmer welcome.</small></p>
+            </div>
+
+            <div class="feature">
+                <span>03</span>
+                <p><strong>Your care, considered</strong><small>Personal decisions, made together.</small></p>
+            </div>
+
+        </div>
+
+        <a href="#contact" class="about-btn">
+            A little more about us <span aria-hidden="true">↗</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- APPOINTMENT SECTION -->
+<section class="appointment" id="appointment">
+    <div class="appointment-intro">
+        <p class="section-tag">YOUR NEXT STEP</p>
+        <h2>Let's make time<br><em>for your health.</em></h2>
+        <p>Tell us a little about what you need. This demo form keeps requests on this device and does not contact the clinic.</p>
+        <div class="appointment-aside"><span aria-hidden="true">✳</span><p>Not sure where to start?<br><a href="mailto:careplus@example.com">We're happy to help.</a></p></div>
+    </div>
+    <form id="appointment-form" novalidate>
+        <div class="form-field">
+        <label for="patient-name">Full name</label>
+        <input type="text" id="patient-name" name="patient-name" autocomplete="name" maxlength="50" required aria-describedby="patient-name-error">
+        <small class="field-error" id="patient-name-error" aria-live="polite"></small>
+        </div>
+        <div class="form-field">
+        <label for="patient-phone">Mobile number (10 digits)</label>
+        <input type="tel" id="patient-phone" name="patient-phone" autocomplete="tel" inputmode="numeric" maxlength="10" required aria-describedby="patient-phone-error">
+        <small class="field-error" id="patient-phone-error" aria-live="polite"></small>
+        </div>
+        <div class="form-field">
+        <label for="patient-email">Email</label>
+        <input type="email" id="patient-email" name="patient-email" autocomplete="email" required aria-describedby="patient-email-error">
+        <small class="field-error" id="patient-email-error" aria-live="polite"></small>
+        </div>
+        <div class="form-field">
+        <label for="patient-service">Service</label>
+        <select id="patient-service" name="patient-service" required aria-describedby="patient-service-error">
+            <option value="">Choose a service</option>
+        </select>
+        <small class="field-error" id="patient-service-error" aria-live="polite"></small>
+        </div>
+        <div class="form-field">
+        <label for="patient-date">Preferred date</label>
+        <input type="date" id="patient-date" name="patient-date" required aria-describedby="patient-date-error">
+        <small class="field-error" id="patient-date-error" aria-live="polite"></small>
+        </div>
+        <button type="submit">Request appointment <span aria-hidden="true">↗</span></button>
+        <p class="form-message" role="status"></p>
+    </form>
+</section>
+
+<section class="dashboard" id="dashboard" aria-labelledby="dashboard-title">
+    <div class="dashboard-heading">
+        <div>
+            <p class="section-tag">PRACTICE OVERVIEW · DEMO</p>
+            <h2 id="dashboard-title">Appointment <em>ledger.</em></h2>
+        </div>
+        <label class="dashboard-filter" for="appointment-filter">Showing
+            <select id="appointment-filter" aria-label="Filter appointments by status">
+                <option value="all">All requests</option>
+                <option value="Pending">Pending</option>
+                <option value="Completed">Completed</option>
+            </select>
+        </label>
+    </div>
+    <div class="dashboard-stats" aria-label="Appointment statistics">
+        <article class="stat-item"><span>Total appointments</span><strong id="total-appointments">0</strong></article>
+        <article class="stat-item"><span>Pending</span><strong id="pending-appointments">0</strong></article>
+        <article class="stat-item"><span>Completed</span><strong id="completed-appointments">0</strong></article>
+    </div>
+    <div class="table-wrap">
+        <table class="appointment-table">
+            <thead><tr><th>Patient</th><th>Service</th><th>Preferred date</th><th>Status</th><th>Manage</th></tr></thead>
+            <tbody id="appointment-list"></tbody>
+        </table>
+        <p class="dashboard-empty" id="dashboard-empty">No appointment requests yet. New demo requests will appear here.</p>
+    </div>
+    <p class="dashboard-note">Demo dashboard · Requests are saved only in this browser.</p>
+</section>
+</main>
+
+<footer class="footer" id="contact">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <a class="footer-wordmark" href="#home">FYT's CarePlus <em>Clinic</em></a>
+            <span class="footer-location">THOUGHTFUL HEALTHCARE · PUNE</span>
+            <p>
+                Your health is our priority. We provide
+                quality healthcare with compassion,
+                care and trust.
+            </p>
+        </div>
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#appointment">Appointments</a></li>
+                <li><a href="#dashboard">Practice overview</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h3>Come say hello</h3>
+            <p><a href="mailto:careplus@example.com">careplus@example.com</a></p>
+            <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+            <p>Pune, Maharashtra</p>
+        </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+        <p>© 2026 FYT's CarePlus Clinic</p>
+        <a href="#home">Back to the top ↑</a>
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
